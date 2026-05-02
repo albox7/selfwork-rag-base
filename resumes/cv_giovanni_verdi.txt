@@ -1,0 +1,19 @@
+### Informazioni personali
+Nome: Giovanni Verdi
+Email: giovanni.verdi@email.it
+Telefono: +39 320 5556677
+
+### Profilo professionale
+Full-stack developer con 5 anni di esperienza in Python, JavaScript e React.
+Sviluppa applicazioni web scalabili, API REST e microservizi.
+
+### Competenze
+- Python (Django, FastAPI)
+- JavaScript / TypeScript (React, Node.js)
+- Database SQL e NoSQL (PostgreSQL, MongoDB)
+- Docker, Kubernetes, AWS
+- Test automatizzati e CI/CD
+
+### Esperienze
+Senior Developer presso CloudCo dal 2022 ad oggi.
+Developer presso WebAgency dal 2019 al 2022.

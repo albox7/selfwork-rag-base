@@ -1,0 +1,21 @@
+### Informazioni personali
+Nome: Laura Bianchi
+Email: laura.bianchi@email.it
+Telefono: +39 347 9876543
+
+### Profilo professionale
+Esperta di cybersecurity con certificazione CEH (Certified Ethical Hacker).
+6 anni di esperienza in penetration testing, audit di sicurezza e protezione di infrastrutture web.
+Ha messo in sicurezza siti e applicazioni per banche, e-commerce e PMI.
+
+### Competenze
+- Penetration testing (web e network)
+- Vulnerability assessment
+- OWASP Top 10
+- Burp Suite, Metasploit, Nmap
+- Sicurezza applicativa e hardening server
+
+### Certificazioni
+- CEH (Certified Ethical Hacker)
+- CompTIA Security+
+- OSCP in corso

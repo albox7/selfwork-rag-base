@@ -1,0 +1,20 @@
+### Informazioni personali
+Nome: Marco Rossi
+Email: marco.rossi@email.it
+Telefono: +39 333 1234567
+
+### Profilo professionale
+Marketing manager con oltre 8 anni di esperienza nella promozione di prodotti tech.
+Specializzato in campagne digitali, social media marketing e brand awareness.
+Ha guidato lanci di prodotto per startup e aziende mid-size con budget fino a 500k euro.
+
+### Competenze
+- Strategie di marketing digitale
+- Google Ads, Meta Ads, LinkedIn Ads
+- SEO e content marketing
+- Analytics e KPI tracking
+- Gestione di team creativi
+
+### Esperienze
+Marketing Manager presso TechCorp dal 2020 al 2024.
+Specialista marketing presso StartupX dal 2016 al 2020.
